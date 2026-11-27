@@ -1,0 +1,9 @@
+A. Quais campos você precisou mudar em relação ao exemplo de publicações?
+B. O que mudou na ficha quando você trocou o ID de 1 para 2?
+C. Qual linha do seu código coloca o nome recebido dentro da página?
+
+A - Mudar os ids e um pouco dos textos no index, escrever no script.js para quando o botão as informações aparecerem e personalizar do meu jeito no style.css
+
+B - O Nome, Username, Email, Telefone e Website mudaram por ser um ID diferente
+
+C - Na decima quinta linha

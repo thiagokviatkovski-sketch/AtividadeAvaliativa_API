@@ -1,0 +1,42 @@
+@font-face {
+    font-family: bear;
+    src: url(/font/Azonix.otf);
+}
+
+body {
+    font-family: bear;
+    background-color: #5f5f5d;
+    background-image: url(/images/Weekly_Updates_Thumbnail2.webp);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: #ffffff;
+    text-shadow: 3px 3px #640914;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+button {
+    font-family: bear;
+    background-color: #8f2829;
+    font-size: 25px;
+    padding: 16px 17px;
+    color: #ffffff;
+    text-shadow: #640914 4px 4px;
+    border-radius: 4px;
+    
+}
+
+.caixa {
+    background-color: rgba(37, 37, 37, 0.95);
+    padding: 40px;
+    border-radius: 15px;
+    border: 2px solid #8f2829;
+    text-align: center;
+    max-width: 600px;
+    width: 90%;
+}
